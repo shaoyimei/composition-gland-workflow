@@ -71,8 +71,7 @@ pip install -r requirements.txt
 
 ## Citation
 
-The archived version is deposited in Zenodo. DOI and citation details are filled in after the Zenodo
-record is minted:
+The archived version is deposited in Zenodo (DOI: 10.5281/zenodo.25838348). Suggested citation:
 
 ```
 Mei S, Qin L, Fan Y, et al. composition-gland-workflow. Zenodo, v1.0.0. https://doi.org/10.5281/zenodo.25838348
