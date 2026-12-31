@@ -1,4 +1,5 @@
 [README.md](https://github.com/user-attachments/files/37055004/README.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25838348.svg)](https://doi.org/10.5281/zenodo.25838348)
 # Composition-correction workflow for bulk gland transcriptomes
 
 **A portable composition-correction workflow for bulk gland transcriptomes, validated across human
